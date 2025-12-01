@@ -1,0 +1,21 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore dataset SIBI
+sibi/
+
+# __pycache__ & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Model & training output
+model.h5
+labels.json
+gdata/
+research_notes.txt
+
+# VSCode
+.vscode/
