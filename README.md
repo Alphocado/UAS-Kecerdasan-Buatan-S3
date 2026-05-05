@@ -1,9 +1,4 @@
-Berikut **README.md lengkap**, profesional, dan siap tempel di GitHub / folder proyek.
-Sudah termasuk: cara aktifkan venv, instalasi, cara train, cara tes, cara train SIBI, troubleshooting, dan struktur folder.
-
----
-
-# 📘 **README – InclusiveVision: Kamera Cerdas Penerjemah Bahasa Isyarat**
+# 📘 **InclusiveVision: Kamera Cerdas Penerjemah Bahasa Isyarat**
 
 _Prototype AI untuk penerjemahan Bahasa Isyarat Indonesia (SIBI/BISINDO)_
 
